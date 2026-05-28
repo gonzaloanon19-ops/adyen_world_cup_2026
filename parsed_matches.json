@@ -1,0 +1,620 @@
+[
+  {
+    "phaseRaw": "Grupo A",
+    "home": "México",
+    "away": "Sudáfrica",
+    "isoDate": "2026-06-11T21:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo A",
+    "home": "Corea del Sur",
+    "away": "República Checa",
+    "isoDate": "2026-06-12T04:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo B",
+    "home": "Canadá",
+    "away": "Bosnia y Herzegovina",
+    "isoDate": "2026-06-12T21:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo D",
+    "home": "EEUU",
+    "away": "Paraguay",
+    "isoDate": "2026-06-13T03:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo B",
+    "home": "Catar",
+    "away": "Suiza",
+    "isoDate": "2026-06-13T21:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo C",
+    "home": "Brasil",
+    "away": "Marruecos",
+    "isoDate": "2026-06-14T00:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo C",
+    "home": "Haití",
+    "away": "Escocia",
+    "isoDate": "2026-06-14T03:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo D",
+    "home": "Australia",
+    "away": "Turquía",
+    "isoDate": "2026-06-14T06:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo E",
+    "home": "Alemania",
+    "away": "Curasao",
+    "isoDate": "2026-06-14T19:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo F",
+    "home": "Holanda",
+    "away": "Japón",
+    "isoDate": "2026-06-14T22:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo E",
+    "home": "Costa de Marfil",
+    "away": "Ecuador",
+    "isoDate": "2026-06-15T01:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo F",
+    "home": "Suecia",
+    "away": "Túnez",
+    "isoDate": "2026-06-15T04:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo H",
+    "home": "España",
+    "away": "Cabo Verde",
+    "isoDate": "2026-06-15T18:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo G",
+    "home": "Bélgica",
+    "away": "Egipto",
+    "isoDate": "2026-06-15T21:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo H",
+    "home": "Arabia Saudí",
+    "away": "Uruguay",
+    "isoDate": "2026-06-16T00:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo G",
+    "home": "Irán",
+    "away": "Nueva Zelanda",
+    "isoDate": "2026-06-16T03:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo I",
+    "home": "Francia",
+    "away": "Senegal",
+    "isoDate": "2026-06-16T21:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo I",
+    "home": "Irak",
+    "away": "Noruega",
+    "isoDate": "2026-06-17T00:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo J",
+    "home": "Argentina",
+    "away": "Argelia",
+    "isoDate": "2026-06-17T03:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo J",
+    "home": "Austria",
+    "away": "Jordania",
+    "isoDate": "2026-06-17T06:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo K",
+    "home": "Portugal",
+    "away": "Congo Democrático",
+    "isoDate": "2026-06-17T19:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo L",
+    "home": "Inglaterra",
+    "away": "Croacia",
+    "isoDate": "2026-06-17T22:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo L",
+    "home": "Ghana",
+    "away": "Panamá",
+    "isoDate": "2026-06-18T01:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo K",
+    "home": "Uzbekistán",
+    "away": "Colombia",
+    "isoDate": "2026-06-18T04:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo A",
+    "home": "República Checa",
+    "away": "Sudáfrica",
+    "isoDate": "2026-06-18T18:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo B",
+    "home": "Suiza",
+    "away": "Bosnia y Herzegovina",
+    "isoDate": "2026-06-18T21:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo B",
+    "home": "Canadá",
+    "away": "Catar",
+    "isoDate": "2026-06-19T00:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo A",
+    "home": "México",
+    "away": "Corea del Sur",
+    "isoDate": "2026-06-19T03:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo D",
+    "home": "EEUU",
+    "away": "Australia",
+    "isoDate": "2026-06-19T21:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo C",
+    "home": "Escocia",
+    "away": "Marruecos",
+    "isoDate": "2026-06-20T00:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo C",
+    "home": "Brasil",
+    "away": "Haití",
+    "isoDate": "2026-06-20T02:30:00Z"
+  },
+  {
+    "phaseRaw": "Grupo D",
+    "home": "Turquía",
+    "away": "Paraguay",
+    "isoDate": "2026-06-20T05:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo F",
+    "home": "Holanda",
+    "away": "Suecia",
+    "isoDate": "2026-06-20T19:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo E",
+    "home": "Alemania",
+    "away": "Costa de Marfil",
+    "isoDate": "2026-06-20T22:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo E",
+    "home": "Ecuador",
+    "away": "Curasao",
+    "isoDate": "2026-06-21T02:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo F",
+    "home": "Túnez",
+    "away": "Japón",
+    "isoDate": "2026-06-21T06:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo H",
+    "home": "España",
+    "away": "Arabia Saudí",
+    "isoDate": "2026-06-21T18:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo G",
+    "home": "Bélgica",
+    "away": "Irán",
+    "isoDate": "2026-06-21T21:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo H",
+    "home": "Uruguay",
+    "away": "Cabo Verde",
+    "isoDate": "2026-06-22T00:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo G",
+    "home": "Nueva Zelanda",
+    "away": "Egipto",
+    "isoDate": "2026-06-22T03:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo J",
+    "home": "Argentina",
+    "away": "Austria",
+    "isoDate": "2026-06-22T19:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo I",
+    "home": "Francia",
+    "away": "Irak",
+    "isoDate": "2026-06-22T23:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo I",
+    "home": "Noruega",
+    "away": "Senegal",
+    "isoDate": "2026-06-23T02:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo J",
+    "home": "Jordania",
+    "away": "Argelia",
+    "isoDate": "2026-06-23T05:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo K",
+    "home": "Portugal",
+    "away": "Uzbekistán",
+    "isoDate": "2026-06-23T19:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo L",
+    "home": "Inglaterra",
+    "away": "Ghana",
+    "isoDate": "2026-06-23T22:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo K",
+    "home": "Colombia",
+    "away": "Congo Democrático",
+    "isoDate": "2026-06-24T04:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo B",
+    "home": "Suiza",
+    "away": "Canadá",
+    "isoDate": "2026-06-24T21:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo B",
+    "home": "Bosnia y Herzegovina",
+    "away": "Catar",
+    "isoDate": "2026-06-24T21:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo C",
+    "home": "Escocia",
+    "away": "Brasil",
+    "isoDate": "2026-06-25T00:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo C",
+    "home": "Marruecos",
+    "away": "Haití",
+    "isoDate": "2026-06-25T00:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo A",
+    "home": "República Checa",
+    "away": "México",
+    "isoDate": "2026-06-25T03:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo A",
+    "home": "Sudáfrica",
+    "away": "Corea del Sur",
+    "isoDate": "2026-06-25T03:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo E",
+    "home": "Curasao",
+    "away": "Costa de Marfil",
+    "isoDate": "2026-06-25T22:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo E",
+    "home": "Ecuador",
+    "away": "Alemania",
+    "isoDate": "2026-06-25T22:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo F",
+    "home": "Japón",
+    "away": "Suecia",
+    "isoDate": "2026-06-26T01:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo F",
+    "home": "Túnez",
+    "away": "Holanda",
+    "isoDate": "2026-06-26T01:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo D",
+    "home": "Turquía",
+    "away": "EEUU",
+    "isoDate": "2026-06-26T04:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo D",
+    "home": "Paraguay",
+    "away": "Australia",
+    "isoDate": "2026-06-26T04:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo I",
+    "home": "Noruega",
+    "away": "Francia",
+    "isoDate": "2026-06-26T21:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo I",
+    "home": "Senegal",
+    "away": "Irak",
+    "isoDate": "2026-06-26T21:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo H",
+    "home": "Uruguay",
+    "away": "España",
+    "isoDate": "2026-06-27T02:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo H",
+    "home": "Cabo Verde",
+    "away": "Arabia Saudí",
+    "isoDate": "2026-06-27T02:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo G",
+    "home": "Egipto",
+    "away": "Irán",
+    "isoDate": "2026-06-27T05:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo G",
+    "home": "Nueva Zelanda",
+    "away": "Bélgica",
+    "isoDate": "2026-06-27T05:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo L",
+    "home": "Panamá",
+    "away": "Inglaterra",
+    "isoDate": "2026-06-27T23:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo L",
+    "home": "Croacia",
+    "away": "Ghana",
+    "isoDate": "2026-06-27T23:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo K",
+    "home": "Congo Democrático",
+    "away": "Uzbekistán",
+    "isoDate": "2026-06-28T01:30:00Z"
+  },
+  {
+    "phaseRaw": "Grupo K",
+    "home": "Colombia",
+    "away": "Portugal",
+    "isoDate": "2026-06-28T01:30:00Z"
+  },
+  {
+    "phaseRaw": "Grupo J",
+    "home": "Jordania",
+    "away": "Argentina",
+    "isoDate": "2026-06-28T04:00:00Z"
+  },
+  {
+    "phaseRaw": "Grupo J",
+    "home": "Argelia",
+    "away": "Austria",
+    "isoDate": "2026-06-28T04:00:00Z"
+  },
+  {
+    "phaseRaw": "Ronda de 32",
+    "home": "2A",
+    "away": "2B",
+    "isoDate": "2026-06-28T21:00:00Z"
+  },
+  {
+    "phaseRaw": "Ronda de 32",
+    "home": "1C",
+    "away": "2F",
+    "isoDate": "2026-06-29T19:00:00Z"
+  },
+  {
+    "phaseRaw": "Ronda de 32",
+    "home": "1E",
+    "away": "3A/3B/3C/3D/3F",
+    "isoDate": "2026-06-29T22:30:00Z"
+  },
+  {
+    "phaseRaw": "Ronda de 32",
+    "home": "1F",
+    "away": "2C",
+    "isoDate": "2026-06-30T03:00:00Z"
+  },
+  {
+    "phaseRaw": "Ronda de 32",
+    "home": "2E",
+    "away": "2I",
+    "isoDate": "2026-06-30T19:00:00Z"
+  },
+  {
+    "phaseRaw": "Ronda de 32",
+    "home": "1I",
+    "away": "3C/3D/3F/3G/3H",
+    "isoDate": "2026-06-30T23:00:00Z"
+  },
+  {
+    "phaseRaw": "Ronda de 32",
+    "home": "1A",
+    "away": "3C/3E/3F/3H/3I",
+    "isoDate": "2026-07-01T03:00:00Z"
+  },
+  {
+    "phaseRaw": "Ronda de 32",
+    "home": "1L",
+    "away": "3E/3H/3I/3J/3K",
+    "isoDate": "2026-07-01T18:00:00Z"
+  },
+  {
+    "phaseRaw": "Ronda de 32",
+    "home": "1G (World)",
+    "away": "3A/3E/3H/3I/3J",
+    "isoDate": "2026-07-01T22:00:00Z"
+  },
+  {
+    "phaseRaw": "Ronda de 32",
+    "home": "1D",
+    "away": "3B/3E/3F/3I/3J",
+    "isoDate": "2026-07-02T02:00:00Z"
+  },
+  {
+    "phaseRaw": "Ronda de 32",
+    "home": "1H",
+    "away": "2J",
+    "isoDate": "2026-07-02T21:00:00Z"
+  },
+  {
+    "phaseRaw": "Ronda de 32",
+    "home": "2K",
+    "away": "2L",
+    "isoDate": "2026-07-03T01:00:00Z"
+  },
+  {
+    "phaseRaw": "Ronda de 32",
+    "home": "1B",
+    "away": "3E/3F/3G/3I/3J",
+    "isoDate": "2026-07-03T05:00:00Z"
+  },
+  {
+    "phaseRaw": "Ronda de 32",
+    "home": "2D",
+    "away": "2G",
+    "isoDate": "2026-07-03T20:00:00Z"
+  },
+  {
+    "phaseRaw": "Ronda de 32",
+    "home": "1J",
+    "away": "2H",
+    "isoDate": "2026-07-04T00:00:00Z"
+  },
+  {
+    "phaseRaw": "Ronda de 32",
+    "home": "1K",
+    "away": "3D/3E/3I/3J/3L",
+    "isoDate": "2026-07-04T03:30:00Z"
+  },
+  {
+    "phaseRaw": "Octavos de final",
+    "home": "W73",
+    "away": "W75",
+    "isoDate": "2026-07-04T19:00:00Z"
+  },
+  {
+    "phaseRaw": "Octavos de final",
+    "home": "W74",
+    "away": "W77",
+    "isoDate": "2026-07-04T23:00:00Z"
+  },
+  {
+    "phaseRaw": "Octavos de final",
+    "home": "W76",
+    "away": "W78",
+    "isoDate": "2026-07-05T22:00:00Z"
+  },
+  {
+    "phaseRaw": "Octavos de final",
+    "home": "W79",
+    "away": "W80",
+    "isoDate": "2026-07-06T02:00:00Z"
+  },
+  {
+    "phaseRaw": "Octavos de final",
+    "home": "W83",
+    "away": "W84",
+    "isoDate": "2026-07-06T21:00:00Z"
+  },
+  {
+    "phaseRaw": "Octavos de final",
+    "home": "W81",
+    "away": "W82",
+    "isoDate": "2026-07-07T02:00:00Z"
+  },
+  {
+    "phaseRaw": "Octavos de final",
+    "home": "W86",
+    "away": "W88",
+    "isoDate": "2026-07-07T18:00:00Z"
+  },
+  {
+    "phaseRaw": "Octavos de final",
+    "home": "W85",
+    "away": "W87",
+    "isoDate": "2026-07-07T22:00:00Z"
+  },
+  {
+    "phaseRaw": "Cuartos de final",
+    "home": "W89",
+    "away": "W90",
+    "isoDate": "2026-07-09T22:00:00Z"
+  },
+  {
+    "phaseRaw": "Cuartos de final",
+    "home": "W93",
+    "away": "W94",
+    "isoDate": "2026-07-10T21:00:00Z"
+  },
+  {
+    "phaseRaw": "Cuartos de final",
+    "home": "W91",
+    "away": "W92",
+    "isoDate": "2026-07-11T23:00:00Z"
+  },
+  {
+    "phaseRaw": "Cuartos de final",
+    "home": "W95",
+    "away": "W96",
+    "isoDate": "2026-07-12T03:00:00Z"
+  },
+  {
+    "phaseRaw": "Semifinales",
+    "home": "W97",
+    "away": "W98",
+    "isoDate": "2026-07-14T21:00:00Z"
+  },
+  {
+    "phaseRaw": "Semifinales",
+    "home": "W99",
+    "away": "W100",
+    "isoDate": "2026-07-15T21:00:00Z"
+  },
+  {
+    "phaseRaw": "Partido por el tercer puesto",
+    "home": "L101",
+    "away": "L102",
+    "isoDate": "2026-07-18T23:00:00Z"
+  },
+  {
+    "phaseRaw": "Final",
+    "home": "W101",
+    "away": "W102",
+    "isoDate": "2026-07-19T21:00:00Z"
+  }
+]

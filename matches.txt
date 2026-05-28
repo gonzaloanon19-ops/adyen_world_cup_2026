@@ -1,0 +1,756 @@
+jue, 11 de jun
+Grupo A
+
+México
+
+Sudáfrica
+jue, 11 de jun
+21:00
+vie, 12 de jun
+Grupo A
+
+Corea del Sur
+
+República Checa
+vie, 12 de jun
+4:00
+Grupo B
+
+Canadá
+
+Bosnia y Herzegovina
+vie, 12 de jun
+21:00
+sáb, 13 de jun
+Grupo D
+
+EEUU
+
+Paraguay
+sáb, 13 de jun
+3:00
+Grupo B
+
+Catar
+
+Suiza
+sáb, 13 de jun
+21:00
+dom, 14 de jun
+Grupo C
+
+Brasil
+
+Marruecos
+dom, 14 de jun
+0:00
+Grupo C
+
+Haití
+
+Escocia
+dom, 14 de jun
+3:00
+Grupo D
+
+Australia
+
+Turquía
+dom, 14 de jun
+6:00
+Grupo E
+
+Alemania
+
+Curasao
+dom, 14 de jun
+19:00
+Grupo F
+
+Holanda
+
+Japón
+dom, 14 de jun
+22:00
+lun, 15 de jun
+Grupo E
+
+Costa de Marfil
+
+Ecuador
+lun, 15 de jun
+1:00
+Grupo F
+
+Suecia
+
+Túnez
+lun, 15 de jun
+4:00
+Grupo H
+
+España
+
+Cabo Verde
+lun, 15 de jun
+18:00
+Grupo G
+
+Bélgica
+
+Egipto
+lun, 15 de jun
+21:00
+mar, 16 de jun
+Grupo H
+
+Arabia Saudí
+
+Uruguay
+mar, 16 de jun
+0:00
+Grupo G
+
+Irán
+
+Nueva Zelanda
+mar, 16 de jun
+3:00
+Grupo I
+
+Francia
+
+Senegal
+mar, 16 de jun
+21:00
+mié, 17 de jun
+Grupo I
+
+Irak
+
+Noruega
+mié, 17 de jun
+0:00
+Grupo J
+
+Argentina
+
+Argelia
+mié, 17 de jun
+3:00
+Grupo J
+
+Austria
+
+Jordania
+mié, 17 de jun
+6:00
+Grupo K
+
+Portugal
+
+Congo Democrático
+mié, 17 de jun
+19:00
+Grupo L
+
+Inglaterra
+
+Croacia
+mié, 17 de jun
+22:00
+jue, 18 de jun
+Grupo L
+
+Ghana
+
+Panamá
+jue, 18 de jun
+1:00
+Grupo K
+
+Uzbekistán
+
+Colombia
+jue, 18 de jun
+4:00
+Grupo A
+
+República Checa
+
+Sudáfrica
+jue, 18 de jun
+18:00
+Grupo B
+
+Suiza
+
+Bosnia y Herzegovina
+jue, 18 de jun
+21:00
+vie, 19 de jun
+Grupo B
+
+Canadá
+
+Catar
+vie, 19 de jun
+0:00
+Grupo A
+
+México
+
+Corea del Sur
+vie, 19 de jun
+3:00
+Grupo D
+
+EEUU
+
+Australia
+vie, 19 de jun
+21:00
+sáb, 20 de jun
+Grupo C
+
+Escocia
+
+Marruecos
+sáb, 20 de jun
+0:00
+Grupo C
+
+Brasil
+
+Haití
+sáb, 20 de jun
+2:30
+Grupo D
+
+Turquía
+
+Paraguay
+sáb, 20 de jun
+5:00
+Grupo F
+
+Holanda
+
+Suecia
+sáb, 20 de jun
+19:00
+Grupo E
+
+Alemania
+
+Costa de Marfil
+sáb, 20 de jun
+22:00
+dom, 21 de jun
+Grupo E
+
+Ecuador
+
+Curasao
+dom, 21 de jun
+2:00
+Grupo F
+
+Túnez
+
+Japón
+dom, 21 de jun
+6:00
+Grupo H
+
+España
+
+Arabia Saudí
+dom, 21 de jun
+18:00
+Grupo G
+
+Bélgica
+
+Irán
+dom, 21 de jun
+21:00
+lun, 22 de jun
+Grupo H
+
+Uruguay
+
+Cabo Verde
+lun, 22 de jun
+0:00
+Grupo G
+
+Nueva Zelanda
+
+Egipto
+lun, 22 de jun
+3:00
+Grupo J
+
+Argentina
+
+Austria
+lun, 22 de jun
+19:00
+Grupo I
+
+Francia
+
+Irak
+lun, 22 de jun
+23:00
+mar, 23 de jun
+Grupo I
+
+Noruega
+
+Senegal
+mar, 23 de jun
+2:00
+Grupo J
+
+Jordania
+
+Argelia
+mar, 23 de jun
+5:00
+Grupo K
+
+Portugal
+
+Uzbekistán
+mar, 23 de jun
+19:00
+Grupo L
+
+Inglaterra
+
+Ghana
+mar, 23 de jun
+22:00
+mié, 24 de jun
+Grupo K
+
+Colombia
+
+Congo Democrático
+mié, 24 de jun
+4:00
+Grupo B
+
+Suiza
+
+Canadá
+mié, 24 de jun
+21:00
+Grupo B
+
+Bosnia y Herzegovina
+
+Catar
+mié, 24 de jun
+21:00
+jue, 25 de jun
+Grupo C
+
+Escocia
+
+Brasil
+jue, 25 de jun
+0:00
+Grupo C
+
+Marruecos
+
+Haití
+jue, 25 de jun
+0:00
+Grupo A
+
+República Checa
+
+México
+jue, 25 de jun
+3:00
+Grupo A
+
+Sudáfrica
+
+Corea del Sur
+jue, 25 de jun
+3:00
+Grupo E
+
+Curasao
+
+Costa de Marfil
+jue, 25 de jun
+22:00
+Grupo E
+
+Ecuador
+
+Alemania
+jue, 25 de jun
+22:00
+vie, 26 de jun
+Grupo F
+
+Japón
+
+Suecia
+vie, 26 de jun
+1:00
+Grupo F
+
+Túnez
+
+Holanda
+vie, 26 de jun
+1:00
+Grupo D
+
+Turquía
+
+EEUU
+vie, 26 de jun
+4:00
+Grupo D
+
+Paraguay
+
+Australia
+vie, 26 de jun
+4:00
+Grupo I
+
+Noruega
+
+Francia
+vie, 26 de jun
+21:00
+Grupo I
+
+Senegal
+
+Irak
+vie, 26 de jun
+21:00
+sáb, 27 de jun
+Grupo H
+
+Uruguay
+
+España
+sáb, 27 de jun
+2:00
+Grupo H
+
+Cabo Verde
+
+Arabia Saudí
+sáb, 27 de jun
+2:00
+Grupo G
+
+Egipto
+
+Irán
+sáb, 27 de jun
+5:00
+Grupo G
+
+Nueva Zelanda
+
+Bélgica
+sáb, 27 de jun
+5:00
+Grupo L
+
+Panamá
+
+Inglaterra
+sáb, 27 de jun
+23:00
+Grupo L
+
+Croacia
+
+Ghana
+sáb, 27 de jun
+23:00
+dom, 28 de jun
+Grupo K
+
+Congo Democrático
+
+Uzbekistán
+dom, 28 de jun
+1:30
+Grupo K
+
+Colombia
+
+Portugal
+dom, 28 de jun
+1:30
+Grupo J
+
+Jordania
+
+Argentina
+dom, 28 de jun
+4:00
+Grupo J
+
+Argelia
+
+Austria
+dom, 28 de jun
+4:00
+Ronda de 32
+
+2A
+
+2B
+dom, 28 de jun
+21:00
+lun, 29 de jun
+Ronda de 32
+
+1C
+
+2F
+lun, 29 de jun
+19:00
+Ronda de 32
+
+1E
+
+3A/3B/3C/3D/3F
+lun, 29 de jun
+22:30
+mar, 30 de jun
+Ronda de 32
+
+1F
+
+2C
+mar, 30 de jun
+3:00
+Ronda de 32
+
+2E
+
+2I
+mar, 30 de jun
+19:00
+Ronda de 32
+
+1I
+
+3C/3D/3F/3G/3H
+mar, 30 de jun
+23:00
+mié, 1 de jul
+Ronda de 32
+
+1A
+
+3C/3E/3F/3H/3I
+mié, 1 de jul
+3:00
+Ronda de 32
+
+1L
+
+3E/3H/3I/3J/3K
+mié, 1 de jul
+18:00
+Ronda de 32
+
+1G (World)
+
+3A/3E/3H/3I/3J
+mié, 1 de jul
+22:00
+jue, 2 de jul
+Ronda de 32
+
+1D
+
+3B/3E/3F/3I/3J
+jue, 2 de jul
+2:00
+Ronda de 32
+
+1H
+
+2J
+jue, 2 de jul
+21:00
+vie, 3 de jul
+Ronda de 32
+
+2K
+
+2L
+vie, 3 de jul
+1:00
+Ronda de 32
+
+1B
+
+3E/3F/3G/3I/3J
+vie, 3 de jul
+5:00
+Ronda de 32
+
+2D
+
+2G
+vie, 3 de jul
+20:00
+sáb, 4 de jul
+Ronda de 32
+
+1J
+
+2H
+sáb, 4 de jul
+0:00
+Ronda de 32
+
+1K
+
+3D/3E/3I/3J/3L
+sáb, 4 de jul
+3:30
+Octavos de final
+
+W73
+
+W75
+sáb, 4 de jul
+19:00
+Octavos de final
+
+W74
+
+W77
+sáb, 4 de jul
+23:00
+dom, 5 de jul
+Octavos de final
+
+W76
+
+W78
+dom, 5 de jul
+22:00
+lun, 6 de jul
+Octavos de final
+
+W79
+
+W80
+lun, 6 de jul
+2:00
+Octavos de final
+
+W83
+
+W84
+lun, 6 de jul
+21:00
+mar, 7 de jul
+Octavos de final
+
+W81
+
+W82
+mar, 7 de jul
+2:00
+Octavos de final
+
+W86
+
+W88
+mar, 7 de jul
+18:00
+Octavos de final
+
+W85
+
+W87
+mar, 7 de jul
+22:00
+jue, 9 de jul
+Cuartos de final
+
+W89
+
+W90
+jue, 9 de jul
+22:00
+vie, 10 de jul
+Cuartos de final
+
+W93
+
+W94
+vie, 10 de jul
+21:00
+sáb, 11 de jul
+Cuartos de final
+
+W91
+
+W92
+sáb, 11 de jul
+23:00
+dom, 12 de jul
+Cuartos de final
+
+W95
+
+W96
+dom, 12 de jul
+3:00
+mar, 14 de jul
+Semifinales
+
+W97
+
+W98
+mar, 14 de jul
+21:00
+mié, 15 de jul
+Semifinales
+
+W99
+
+W100
+mié, 15 de jul
+21:00
+sáb, 18 de jul
+Partido por el tercer puesto
+
+L101
+
+L102
+sáb, 18 de jul
+23:00
+dom, 19 de jul
+Final
+
+W101
+
+W102
+dom, 19 de jul
+21:00
